@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<section class="hero"><div><p class="eyebrow">DONATE BLOOD · SAVE LIVES</p><h1>A small act can<br><span>save a life.</span></h1><p>Connect with volunteer blood donors in your community.</p><a class="btn" href="{{ url_for('donors.search') }}">Find a donor</a> <a class="btn light" href="{{ url_for('requests.new_request') }}">Request blood</a></div><div class="drop">♥</div></section>
+<section class="stats"><article><strong>{{ donor_count }}</strong><span>Verified available donors</span></article><article><strong>{{ request_count }}</strong><span>Open blood requests</span></article><article><strong>8</strong><span>Blood groups supported</span></article></section>
+<h2>How it works</h2><section class="cards"><article><h3>1. Register</h3><p>Create an account and optionally add a donor profile.</p></article><article><h3>2. Search</h3><p>Filter verified, consenting donors by blood group and city.</p></article><article><h3>3. Connect</h3><p>Contact the donor and confirm eligibility with medical staff.</p></article></section>
+{% endblock %}
